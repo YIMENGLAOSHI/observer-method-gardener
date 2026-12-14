@@ -1,5 +1,11 @@
 # Observer Method Gardener
 
+
+> [!IMPORTANT]
+> **🔒 本仓已归档（只读）** · `Python` · 最后推送 2026-11-28 · 104 次提交 · **工程枢纽与生态**
+> 内容保留作历史追溯；最新有效版本见 [garden-registry](https://github.com/yimeng2026/garden-registry)。
+> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+
 千界花园的开放方法卡包：面向 `structure_proposer / evidence_skeptic / theory_gardener` 工作流。
 
 ## 内容
