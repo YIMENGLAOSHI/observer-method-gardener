@@ -52,14 +52,12 @@ Q=\frac{1200}{10+5+5}=60.
 图片 111 写出如下能量密度幅值公式，并声称 \(d=1\,\mathrm{nm}\) 时约为 \(1\,\mathrm{kJ/m^3}\)：
 
 \[
-|\varepsilon|=\frac{\pi^2\hbar c}{480d^4}.
-\]
+\|\varepsilon\|=\frac{\pi^2\hbar c}{480d^4}.\]
 
 代入得到约
 
 \[
-|\varepsilon|=6.5006\times10^8\ \mathrm{J/m^3},
-\]
+\|\varepsilon\|=6.5006\times10^8\ \mathrm{J/m^3},\]
 
 而不是 \(10^3\ \mathrm{J/m^3}\)。二者相差约 \(6.5\times10^5\) 倍。静态卡西米尔能量也不能直接等同于可连续提取的免费能源；还需要完整循环、边界做功和能量守恒分析。
 
