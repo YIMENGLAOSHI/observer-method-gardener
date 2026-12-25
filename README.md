@@ -3,8 +3,8 @@
 
 > [!IMPORTANT]
 > **🔒 本仓已归档（只读）** · `Python` · 最后推送 2026-11-28 · 104 次提交 · **工程枢纽与生态**
-> 内容保留作历史追溯；最新有效版本见 [garden-registry](https://github.com/yimeng2026/garden-registry)。
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> 内容保留作历史追溯；最新有效版本见 [garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)。
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 千界花园的开放方法卡包：面向 `structure_proposer / evidence_skeptic / theory_gardener` 工作流。
 
@@ -110,7 +110,7 @@
 - 所有提议默认 `proposal/analogy`，不得修改硬约束或升级全局证据。
 - `readyForTraining=false`，公开可读不等于允许训练。
 - 年度代表案例总评已定稿；全图语义审阅尚未完成，本版本不是最终年度蒸馏模型。
-- 证据记录格式见 [yimeng2026/evidence-schema](https://github.com/yimeng2026/evidence-schema)。
+- 证据记录格式见 [yimeng2026/evidence-schema](https://github.com/YIMENGLAOSHI/evidence-schema)。
 
 ## 花园接口
 
